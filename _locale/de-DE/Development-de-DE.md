@@ -1,6 +1,8 @@
-## Installation
+## Entwicklung
 
-Mit den folgenden Schritten kann die aktuelle Entwicklungsversion unter Google Chrome oder Microsoft Edge installiert werden:
+### Installation
+
+#### Google Chrome / Microsoft Edge
 
  1. Dieses Repository als [ZIP-Archiv bei GitHub herunterladen](https://github.com/SEO-Insights/seo-insights/archive/main.zip).
  2. Das ZIP-Archiv entpacken. Das Verzeichnis `seo-insights-main` sollte zur Verfügung stehen.

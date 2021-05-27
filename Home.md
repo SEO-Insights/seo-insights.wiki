@@ -1,1 +1,3 @@
-SEO Insights liefert die Informationen einer Website um die Analyse und Optimierung aus Sicht der technischen Suchmaschinenoptimierung zu unterstützen.
+# SEO Insights - Wiki
+
+SEO Insights provides the information of a website to support the analysis and optimization from a technical search engine optimization point of view.
